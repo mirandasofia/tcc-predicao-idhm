@@ -15,6 +15,9 @@ env/
 *.jpg
 *.jpeg
 
+# Local configuration
+config.php
+
 # Local/editor files
 .vscode/
 .idea/
